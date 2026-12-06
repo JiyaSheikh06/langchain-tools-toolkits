@@ -37,6 +37,15 @@ Understanding how to organize multiple related tools into a single toolkit.
 - Group multiple tools into a custom `MathToolkit`.
 - Implement `get_tools()` to return a list of available tools.
 
+### 4. Tool Calling
+
+Understanding how LLMs interact with tools through LangChain.
+Bind custom tools to an LLM using bind_tools().
+Generate tool calls based on user queries.
+Extract tool arguments from the LLM response.
+Execute tools using tool.invoke().
+Pass tool results back to the LLM to generate a final response.
+
 ## 🧰 Technologies Used
 
 - Python
@@ -45,6 +54,8 @@ Understanding how to organize multiple related tools into a single toolkit.
 - LangChain Community
 - Pydantic
 - DuckDuckGo Search (`ddgs`)
+- Requests
+- Google Gemini (langchain-google-genai)
 
 ## 📦 Installation
 
@@ -64,6 +75,8 @@ After exploring this notebook, you will understand:
 - How Pydantic schemas define tool inputs.
 - How `BaseTool` works.
 - What toolkits are and how they organize multiple tools.
+- How to bind tools to LLMs and handle tool calling.
+- How tool execution works and how results are returned to the LLM
 
 ## 📂 Repository Structure
 
@@ -71,6 +84,7 @@ After exploring this notebook, you will understand:
 langchain-tools-toolkits/
 │
 ├── tools_langchain.ipynb
+├── too_calling.ipynb
 └── README.md
 ```
 
